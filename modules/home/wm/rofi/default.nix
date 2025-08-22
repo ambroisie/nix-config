@@ -16,7 +16,7 @@ in
       theme = "gruvbox-dark-hard";
 
       settings = {
-        terminal = config.my.home.terminal.program; # null by default
+        terminal = config.my.home.terminal.default; # null by default
       };
     };
   };
