@@ -20,6 +20,7 @@
     # Add my usual agenix key to the defaults
     identityPaths = options.age.identityPaths.default ++ [
       "${config.home.homeDirectory}/.ssh/agenix"
+      "${config.xdg.dataHome}/age/agenix"
     ];
   };
 }
