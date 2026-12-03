@@ -1,4 +1,4 @@
-{ config, lib, options, ... }:
+{ config, lib, ... }:
 
 {
   config.age = {
@@ -17,7 +17,7 @@
       in
       lib.mapAttrs' convertSecrets secrets;
 
-    identityPaths = options.age.identityPaths.default ++ [
+    identityPaths = [
       "/etc/age/agenix"
     ];
   };
