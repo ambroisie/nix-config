@@ -1,4 +1,4 @@
-{ config, inputs, lib, options, ... }:
+{ config, inputs, lib, ... }:
 
 {
   imports = [
@@ -17,9 +17,7 @@
       in
       lib.mapAttrs' convertSecrets secrets;
 
-    # Add my usual agenix key to the defaults
-    identityPaths = options.age.identityPaths.default ++ [
-      "${config.home.homeDirectory}/.ssh/agenix"
+    identityPaths = [
       "${config.xdg.dataHome}/age/agenix"
     ];
   };
