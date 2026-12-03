@@ -1,4 +1,4 @@
-{ config, lib, ... }:
+{ config, lib, options, ... }:
 
 {
   config.age = {
@@ -16,5 +16,9 @@
         secrets = import ./agenix-rules.nix;
       in
       lib.mapAttrs' convertSecrets secrets;
+
+    identityPaths = options.age.identityPaths.default ++ [
+      "/etc/age/agenix"
+    ];
   };
 }
