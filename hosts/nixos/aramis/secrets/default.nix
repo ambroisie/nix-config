@@ -18,8 +18,6 @@
       lib.mapAttrs' convertSecrets secrets;
 
     identityPaths = [
-      # Due to being a laptop, this host does not itself have any SSH keys
-      "/home/ambroisie/.ssh/agenix"
       "/etc/age/agenix"
     ];
   };
