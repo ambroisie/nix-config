@@ -35,7 +35,7 @@ in
         # I don't care for the fancy display
         style = "compact";
         # Get closer to fzf's fuzzy search
-        search_mode = "skim";
+        search_mode = "daemon-fuzzy";
         # Show long command lines at the bottom
         show_preview = true;
         # I like being able to edit my commands
