@@ -46,19 +46,17 @@ in
     };
 
     services.fail2ban.jails = {
-      ${starr} = ''
-        enabled = true
-        filter = ${starr}
-        action = iptables-allports
-      '';
-    };
-
-    environment.etc = {
-      "fail2ban/filter.d/${starr}.conf".text = ''
-        [Definition]
-        failregex = ^.*\|Warn\|Auth\|Auth-Failure ip <HOST> username .*$
-        journalmatch = _SYSTEMD_UNIT=${starr}.service
-      '';
+      ${starr} = {
+        settings = {
+          action = "iptables-allports";
+        };
+        filter = {
+          Definition = {
+            failregex = ''^.*\|Warn\|Auth\|Auth-Failure ip <HOST> username .*$'';
+            journalmatch = "_SYSTEMD_UNIT=${starr}.service";
+          };
+        };
+      };
     };
   };
 }
