@@ -25,6 +25,7 @@ in
       bantime-increment = {
         enable = true;
         rndtime = "5m"; # Use 5 minute jitter to avoid unban evasion
+        overalljails = true;
       };
 
       jails.DEFAULT.settings = {
