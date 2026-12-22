@@ -80,7 +80,7 @@ in
     services.fail2ban.jails = {
       cross-seed = {
         settings = {
-          action = "iptables-allports";
+          port = "http,https";
         };
         filter = {
           Definition = {

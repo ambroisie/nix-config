@@ -48,7 +48,7 @@ in
     services.fail2ban.jails = {
       ${starr} = {
         settings = {
-          action = "iptables-allports";
+          port = "http,https";
         };
         filter = {
           Definition = {

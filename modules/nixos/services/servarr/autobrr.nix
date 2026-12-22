@@ -37,7 +37,7 @@ in
     services.fail2ban.jails = {
       autobrr = {
         settings = {
-          action = "iptables-allports";
+          port = "http,https";
         };
         filter = {
           Definition = {
