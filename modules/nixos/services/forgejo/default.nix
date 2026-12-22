@@ -150,7 +150,7 @@ in
     services.fail2ban.jails = {
       forgejo = {
         settings = {
-          action = "iptables-allports";
+          banaction = "%(banaction_allports)s";
         };
         filter = {
           Definition = {
