@@ -17,8 +17,6 @@ in
         # Wireguard IPs
         "${wgNetCfg.v4.subnet}.0/${toString wgNetCfg.v4.mask}"
         "${wgNetCfg.v6.subnet}::/${toString wgNetCfg.v6.mask}"
-        # Loopback addresses
-        "127.0.0.0/8"
       ];
 
       bantime = "10m";
