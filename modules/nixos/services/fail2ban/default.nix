@@ -21,6 +21,7 @@ in
         "127.0.0.0/8"
       ];
 
+      bantime = "10m";
       maxretry = 5;
 
       bantime-increment = {
@@ -30,7 +31,6 @@ in
 
       jails.DEFAULT.settings = {
         findtime = "4h";
-        bantime = "10m";
       };
     };
   };
