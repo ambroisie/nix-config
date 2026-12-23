@@ -154,7 +154,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*(Failed authentication attempt|invalid credentials|Attempted access of unknown user).* from <ADDR>$'';
+            failregex = ''^.*(Failed authentication attempt|invalid credentials|Attempted access of unknown user).* from \[?<ADDR>\]?(?::\d+)?$'';
             journalmatch = "_SYSTEMD_UNIT=forgejo.service";
           };
         };
