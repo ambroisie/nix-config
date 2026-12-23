@@ -67,7 +67,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*ERROR.*Incorrect username or password from <HOST>'';
+            failregex = ''^.*ERROR.*Incorrect username or password from <ADDR>'';
             journalmatch = "_SYSTEMD_UNIT=mealie.service";
           };
         };

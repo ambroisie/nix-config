@@ -60,7 +60,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*msg="Unsuccessful login".*X-Real-Ip:\[<HOST>\]'';
+            failregex = ''^.*msg="Unsuccessful login".*X-Real-Ip:\[<ADDR>\]'';
             journalmatch = "_SYSTEMD_UNIT=navidrome.service";
           };
         };

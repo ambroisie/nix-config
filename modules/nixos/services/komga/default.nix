@@ -43,7 +43,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.* ip=<HOST>,.*Bad credentials.*$'';
+            failregex = ''^.* ip=<ADDR>,.*Bad credentials.*$'';
             journalmatch = "_SYSTEMD_UNIT=komga.service";
           };
         };

@@ -60,7 +60,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*Login failed for user ".*" IP-address: <HOST>$'';
+            failregex = ''^.*Login failed for user ".*" IP-address: <ADDR>$'';
             journalmatch = "_SYSTEMD_UNIT=calibre-web.service";
           };
         };

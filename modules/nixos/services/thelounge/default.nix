@@ -47,8 +47,8 @@ in
         filter = {
           Definition = {
             failregex = [
-              ''Authentication failed for user .* from <HOST>$''
-              ''Authentication for non existing user attempted from <HOST>$''
+              ''Authentication failed for user .* from <ADDR>$''
+              ''Authentication for non existing user attempted from <ADDR>$''
             ];
             journalmatch = "_SYSTEMD_UNIT=thelounge.service";
           };

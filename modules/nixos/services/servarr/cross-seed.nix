@@ -84,7 +84,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*Unauthorized API access attempt to .* from <HOST>$'';
+            failregex = ''^.*Unauthorized API access attempt to .* from <ADDR>$'';
             journalmatch = "_SYSTEMD_UNIT=cross-seed.service";
           };
         };

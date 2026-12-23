@@ -54,16 +54,16 @@ in
         filter = {
           Definition = {
             failregex = [
-              ''^.*WARNING.*API Key incorrect, Use the api key from Config->General in your 3rd party program: .* \(X-Forwarded-For: <HOST>\) .*$''
-              ''^.*WARNING.*API Key incorrect, Use the api key from Config->General in your 3rd party program: <HOST> .*$''
-              ''^.*WARNING.*API Key missing, please enter the api key from Config->General into your 3rd party program: .* \(X-Forwarded-For: <HOST>\) .*$''
-              ''^.*WARNING.*API Key missing, please enter the api key from Config->General into your 3rd party program: <HOST> .*$''
-              ''^.*WARNING.*Refused connection from: .* \(X-Forwarded-For: <HOST>\) .*$''
-              ''^.*WARNING.*Refused connection from: <HOST> .*$''
-              ''^.*WARNING.*Refused connection with hostname ".*" from: .* \(X-Forwarded-For: <HOST>\) .*$''
-              ''^.*WARNING.*Refused connection with hostname ".*" from: <HOST> .*$''
-              ''^.*WARNING.*Unsuccessful login attempt from .* \(X-Forwarded-For: <HOST>\) .*$''
-              ''^.*WARNING.*Unsuccessful login attempt from <HOST> .*$''
+              ''^.*WARNING.*API Key incorrect, Use the api key from Config->General in your 3rd party program: .* \(X-Forwarded-For: <ADDR>\) .*$''
+              ''^.*WARNING.*API Key incorrect, Use the api key from Config->General in your 3rd party program: <ADDR> .*$''
+              ''^.*WARNING.*API Key missing, please enter the api key from Config->General into your 3rd party program: .* \(X-Forwarded-For: <ADDR>\) .*$''
+              ''^.*WARNING.*API Key missing, please enter the api key from Config->General into your 3rd party program: <ADDR> .*$''
+              ''^.*WARNING.*Refused connection from: .* \(X-Forwarded-For: <ADDR>\) .*$''
+              ''^.*WARNING.*Refused connection from: <ADDR> .*$''
+              ''^.*WARNING.*Refused connection with hostname ".*" from: .* \(X-Forwarded-For: <ADDR>\) .*$''
+              ''^.*WARNING.*Refused connection with hostname ".*" from: <ADDR> .*$''
+              ''^.*WARNING.*Unsuccessful login attempt from .* \(X-Forwarded-For: <ADDR>\) .*$''
+              ''^.*WARNING.*Unsuccessful login attempt from <ADDR> .*$''
             ];
             journalmatch = "_SYSTEMD_UNIT=sabnzbd.service";
           };

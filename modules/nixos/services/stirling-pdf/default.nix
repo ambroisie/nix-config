@@ -61,7 +61,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*Failed login attempt from IP: <HOST>$'';
+            failregex = ''^.*Failed login attempt from IP: <ADDR>$'';
             journalmatch = "_SYSTEMD_UNIT=stirling-pdf.service";
           };
         };

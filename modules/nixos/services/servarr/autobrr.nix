@@ -41,7 +41,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''"message":"Auth: Failed login attempt username: \[.*\] ip: <HOST>"'';
+            failregex = ''"message":"Auth: Failed login attempt username: \[.*\] ip: <ADDR>"'';
             journalmatch = "_SYSTEMD_UNIT=autobrr.service";
           };
         };
