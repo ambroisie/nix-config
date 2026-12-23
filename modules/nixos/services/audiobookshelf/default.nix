@@ -41,7 +41,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*ERROR: \[Auth\] Failed login attempt for username ".*" from ip <ADDR>'';
+            failregex = ''^.*ERROR: \[(?:Local)?Auth\] Failed login attempt for username ".*" from ip <ADDR>(?: \([^)]*\))?$'';
             journalmatch = "_SYSTEMD_UNIT=audiobookshelf.service";
           };
         };
