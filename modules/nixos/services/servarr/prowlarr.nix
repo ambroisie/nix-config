@@ -41,7 +41,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*\|Warn\|Auth\|Auth-Failure ip <ADDR> username .*$'';
+            failregex = ''^.*?\|Warn\|Auth\|Auth-Failure ip <ADDR> username .*$'';
             journalmatch = "_SYSTEMD_UNIT=prowlarr.service";
           };
         };
