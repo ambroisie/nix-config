@@ -45,7 +45,7 @@ in
         };
         filter = {
           Definition = {
-            failregex = ''^.*Authentication request for .* has been denied \(IP: "?<ADDR>"?\)\.'';
+            failregex = ''^.*Authentication request for .* has been denied \(IP: "?<ADDR>"?\)\.$'';
             journalmatch = "_SYSTEMD_UNIT=jellyfin.service";
           };
         };
